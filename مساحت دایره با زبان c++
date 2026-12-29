@@ -1,0 +1,25 @@
+//تمرین جلسه دوم مبانی کامپیوتر
+#include <iostream>
+using namespace std;
+int main()
+{
+    //خطوط 8.9.10 تعریف میکنه متغیر ها را
+    //double برای اعداد اعشاری با تعداد اعشار 2 و بالاتر است
+    double s;
+    double pi;
+    double c;
+
+    cout<<"shoaa ra vared kon:  ";
+
+    cin>>s;
+
+    pi=3.14;
+
+    c=s*s*pi;
+
+    cout<<"masahat:  "<<c<<endl<<endl;
+
+
+    system("pause");
+    return 0;
+}
